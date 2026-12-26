@@ -1,0 +1,6 @@
+{
+  "name": "FraudShield AI",
+  "description": "AI Fraud Detection Assistant for transaction analysis, anomaly detection, ML model training with SMOTE, risk scoring, and fraud alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
